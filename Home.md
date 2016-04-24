@@ -4,6 +4,8 @@
 
 任务分配：根据自己正在学的章节或已经学过的章节来领取翻译任务
 
+进度要求：每个json文件内容都不少，为了让大家看到你的翻译进展，同时提高自身的翻译成就感，请你边翻译边提交。
+
 翻译文件：https://github.com/huluoyang/freecodecamp.cn/tree/dev/seed/challenges
 
 详细进度：
