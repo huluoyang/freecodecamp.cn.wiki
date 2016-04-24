@@ -62,9 +62,9 @@ wish you go go go!
 | 01-front-end-development|html5-and-css.json  | @huluoyang @tEgRaT    | 70%       |
 | 01-front-end-development|bootstrap.json  |  @Hopsken  |  0      |  
 | 01-front-end-development|gear-up-for-success.json  |     | 0       |
-| 01-front-end-development|jquery.json  |    | 0      |
+| 01-front-end-development|jquery.json  |  @gilldong  | 0      |
 | 01-front-end-development|basic-ziplines.json  |    | 0       |
-| 01-front-end-development|base-javascript.json  |    | 0       |
+| 01-front-end-development|base-javascript.json  |  @workcheng  | 0       |
 | 01-front-end-development|object-oriented-and-functional-programming.json  |    | 0       |
 | 01-front-end-development|basic-bonfires.json  |    | 0       |
 | 01-front-end-development|json-apis-and-ajax.json  |    | 0       |
