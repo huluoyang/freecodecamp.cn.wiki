@@ -25,7 +25,7 @@
 另外翻译时请万分注意标点符号，少一个符号或多一个符号都会造成课程录入数据库报错。
 
 例如：
-
+```
 "description": [
   "现在让我们来改变某些文本的颜色。",
   "我们可以通过修改<code>h2</code>元素的<code>style</code>来达到目的。",
@@ -39,7 +39,7 @@
  - "assert($(\"a\").attr(\"href\") === \"#\", 'message: Your <code>a</code> element should be a dead link with a <code>href</code> attribute set to \"#\".');"
  + "assert($(\"a\").attr(\"href\") === \"#\", 'message: 通过把<code>href</code>属性设置为\"#\"，你的<code>a</code>元素应该是一个死链接。 ');"
 ],
-
+```
 注意每行结尾处的逗号千万不要忘记，且每行开头和结尾的逗号、双引号一定得是英文符文，不能是中文符文。
 
 翻译过程中遇到问题，请参阅课程第一章节的翻译记录。
