@@ -1,4 +1,4 @@
-欢迎参与freecodecamp翻译志愿者计划。
+``欢迎参与freecodecamp翻译志愿者计划。
 
 为了满足更多人对中文翻译的强烈需求，同时为了避免重复翻译，现在引入翻译流程。
 
@@ -7,11 +7,12 @@
 翻译文件：https://github.com/huluoyang/freecodecamp.cn/tree/dev/seed/challenges
 
 详细进度：
+
 | 课程            | 章节           |  领取人         | 翻译进度
 | :------------- | :------------- | :------------- | :------------- |
-| 00-getting-started|getting-started.json  | @huluoyang       | 100%       |
+| 00-getting-started|getting-started.json| @huluoyang       | 100%       |
 | 01-front-end-development-certification|html5-and-css.json  | @huluoyang @tEgRaT    | 70%       |
-| 01-front-end-development-certification|bootstrap.json  |    |        |  0
+| 01-front-end-development-certification|bootstrap.json  |    |  0      |  
 | 01-front-end-development-certification|gear-up-for-success.json  |     | 0       |
 | 01-front-end-development-certification|jquery.json  |    | 0      |
 | 01-front-end-development-certification|basic-ziplines.json  |    | 0       |
