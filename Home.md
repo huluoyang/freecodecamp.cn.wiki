@@ -54,7 +54,7 @@
 | 01-front-end-development|bootstrap.json  |  @Hopsken  |  20%      |  
 | 01-front-end-development|gear-up-for-success.json  | @jhonny-me    | 100%       |
 | 01-front-end-development|jquery.json  |  @gilldong  | 0      |
-| 01-front-end-development|basic-ziplines.json  |    | 0       |
+| 01-front-end-development|basic-ziplines.json  |  @xxks-kkk  | 0       |
 | 01-front-end-development|base-javascript.json  |  @workcheng  | 0       |
 | 01-front-end-development|object-oriented-and-functional-programming.json  | @KevinHu-1024   | 0       |
 | 01-front-end-development|basic-bonfires.json  |    | 0       |
