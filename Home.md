@@ -56,7 +56,7 @@
 | 01-front-end-development|jquery.json  |  @gilldong  | 0      |
 | 01-front-end-development|basic-ziplines.json  |    | 0       |
 | 01-front-end-development|base-javascript.json  |  @workcheng  | 0       |
-| 01-front-end-development|object-oriented-and-functional-programming.json  |    | 0       |
+| 01-front-end-development|object-oriented-and-functional-programming.json  | @KevinHu-1024   | 0       |
 | 01-front-end-development|basic-bonfires.json  |    | 0       |
 | 01-front-end-development|json-apis-and-ajax.json  |  @armysheng  |     40%   |
 | 01-front-end-development|intermediate-ziplines.json  |    | 0       |
