@@ -83,7 +83,7 @@
 | 04-video-challenges|chromedevtools.json  |    | 0       |
 | 04-video-challenges|bigonotation.json  |    | 0       |
 
-各位感兴趣想参与翻译的可以在下方留言写上你想翻译的章节，
+各位感兴趣想参与翻译的可以在表格上签上你的大名，
 
 一边学编程、一边练英文、还能帮到人，何乐而不为。
 
