@@ -58,7 +58,7 @@
 | 01-front-end-development|base-javascript.json  |  @workcheng  | 0       |
 | 01-front-end-development|object-oriented-and-functional-programming.json  |    | 0       |
 | 01-front-end-development|basic-bonfires.json  |    | 0       |
-| 01-front-end-development|json-apis-and-ajax.json  |    | 0       |
+| 01-front-end-development|json-apis-and-ajax.json  |  @armysheng  |     40%   |
 | 01-front-end-development|intermediate-ziplines.json  |    | 0       |
 | 01-front-end-development|intermediate-bonfires.json  |    | 0       |
 | 01-front-end-development|advanced-bonfires.json  |    | 0       |
