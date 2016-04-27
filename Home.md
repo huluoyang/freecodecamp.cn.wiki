@@ -13,7 +13,7 @@
 如何领取：点击右上角的edit来更改wiki，在下面的表格中签上你的大名。
 
 如何翻译：fork此项目到你的仓库，翻译完成后New pull requst，
-         然后Create pull requst,最后写上翻译简要即可。
+         然后Create pull requst，最后写上翻译简要即可。
 
 翻译课程：
 
