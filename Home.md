@@ -8,9 +8,17 @@
 
 3、语句通顺，一定要考虑阅读习惯。
 
+任务分配：根据自己正在学的章节或已经学过的章节来领取翻译任务
+
+如何领取：点击右上角的edit来更改wiki，在下面的表格中签上你的大名。
+
+如何翻译：fork此项目到你的仓库，翻译完成后New pull requst，
+         然后Create pull requst,最后写上翻译简要即可。
 翻译课程：
 
-打开https://github.com/huluoyang/freecodecamp.cn/tree/dev/seed/challenges
+打开你的仓库中seed目录里面的challenges目录，修改01-04对应的json文件即可。
+
+类似：https://github.com/huluoyang/freecodecamp.cn/tree/dev/seed/challenges
 
 更改课程对应的.json文件中的discription 和 tests 部分即可，title请不要翻译，
 
@@ -36,13 +44,6 @@
 ```
 
 翻译过程中遇到问题，请参阅课程第一章节的翻译记录。
-
-任务分配：根据自己正在学的章节或已经学过的章节来领取翻译任务
-
-如何领取：点击右上角的edit来更改wiki，在下面的表格中签上你的大名。
-
-如何翻译：fork此项目到你的仓库，翻译完成后New pull requst，
-         然后Create pull requst,最后写上翻译简要即可。
 
 进度要求：每个json文件内容都不少，为了让大家看到你的翻译进度，
          同时提高自身的翻译成就感，请你每翻译完一部分后就提交。
