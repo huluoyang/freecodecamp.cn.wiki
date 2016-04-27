@@ -55,7 +55,7 @@
 | 课程            | 章节           |  领取人         | 翻译进度
 | :------------- | :------------- | :------------- | :------------- |
 | 00-getting-started|getting-started.json| @huluoyang       | 100%       |
-| 01-front-end-development|html5-and-css.json  | @huluoyang @tEgRaT    | 70%       |
+| 01-front-end-development|html5-and-css.json  |  @tEgRaT    | 70%       |
 | 01-front-end-development|bootstrap.json  |  @Hopsken @HQ-Dev  |  30%      |  
 | 01-front-end-development|gear-up-for-success.json  | @jhonny-me    | 100%       |
 | 01-front-end-development|jquery.json  |  @gilldong  | 70%      |
@@ -68,7 +68,7 @@
 | 01-front-end-development|intermediate-bonfires.json  |    | 0       |
 | 01-front-end-development|advanced-bonfires.json  |    | 0       |
 | 01-front-end-development|advanced-ziplines.json  |    | 0       |
-| 01-front-end-development|front-end-development-certificate.json  |    | 0       |
+| 01-front-end-development|front-end-development-certificate.json  |  @huluoyang  | 0       |
 | 02-data-visualization|sass.json  |    | 0       |
 | 02-data-visualization|react.json  |    | 0       |
 | 02-data-visualization|react-projects.json  |    | 0       |
