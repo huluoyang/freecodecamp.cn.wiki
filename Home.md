@@ -34,9 +34,10 @@
   "我们可以通过修改<code>h2</code>元素的<code>style</code>来达到目的。",
   "负责颜色（color）的样式（style）是color样式。",
   "以下是如何将你的<code>h2</code>元素的文本颜色设置为蓝色的方法："    //错误
-  "以下是如何将你的<code>h2</code>元素的文本颜色设置为蓝色的方法：",   //正确
+  "以下是如何将你的<code>h2</code>元素的文本颜色设置为蓝色的方法：",   //正确(数组元素的分隔符-逗号，此处不能省略)
   "<code>&#60;h2 style=\"color: blue\"&#62;CatPhotoApp&#60;/h2&#62;</code>",
-  "修改你的<code>h2</code>元素的style，让文本的颜色变为红色。"
+  "修改你的<code>h2</code>元素的style，让文本的颜色变为红色。",       //错误
+  "修改你的<code>h2</code>元素的style，让文本的颜色变为红色。"        //正确(数组的最后一个元素后面不能有逗号)
 ],
 "tests": [
  - "assert($(\"a\").attr(\"href\") === \"#\", 'message: Your <code>a</code> element should be a dead link with a <code>href</code> attribute set to \"#\".');"
