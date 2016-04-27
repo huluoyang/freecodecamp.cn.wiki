@@ -1,6 +1,4 @@
-欢迎参与freecodecamp翻译志愿者计划。
-
-为了满足更多人对中文翻译的强烈需求，同时为了避免重复翻译，现在引入翻译流程。
+欢迎参与freecodecamp翻译志愿者计划，一边学编程、一边练英文、还能帮到人，何乐而不为。
 
 翻译规范：
 
@@ -18,7 +16,7 @@
 
 因为title会附加在url后面，如果是中文会有问题。
 
-另外翻译时请万分注意标点符号，少一个符号或多一个符号都会造成课程录入数据库报错。
+另外翻译时请注意标点符号，少一个符号或多一个符号都会造成课程录入数据库报错。
 
 例如：
 ```
@@ -39,11 +37,13 @@
 
 翻译过程中遇到问题，请参阅课程第一章节的翻译记录。
 
-多谢参与，^-^，一边学编程，一边练英文，何乐而不为。
-
 任务分配：根据自己正在学的章节或已经学过的章节来领取翻译任务
 
-进度要求：每个json文件内容都不少，为了让大家看到你的翻译进展，同时提高自身的翻译成就感，请你边翻译边提交。
+如何领取：点击右上角的edit来更改wiki，在下面的表格中签上你的大名。
+
+如何翻译：fork此项目到你的仓库，创建分支，本地更改后pullrequest。
+
+进度要求：每个json文件内容都不少，为了让大家看到你的翻译进度，同时提高自身的翻译成就感，请你边翻译边提交。
 
 详细进度：
 
@@ -51,12 +51,12 @@
 | :------------- | :------------- | :------------- | :------------- |
 | 00-getting-started|getting-started.json| @huluoyang       | 100%       |
 | 01-front-end-development|html5-and-css.json  | @huluoyang @tEgRaT    | 70%       |
-| 01-front-end-development|bootstrap.json  |  @Hopsken @HQ-Dev  |  20%      |  
+| 01-front-end-development|bootstrap.json  |  @Hopsken @HQ-Dev  |  30%      |  
 | 01-front-end-development|gear-up-for-success.json  | @jhonny-me    | 100%       |
 | 01-front-end-development|jquery.json  |  @gilldong  | 0      |
 | 01-front-end-development|basic-ziplines.json  |  @xxks-kkk  | 0       |
-| 01-front-end-development|base-javascript.json  |  @workcheng  | 0       |
-| 01-front-end-development|object-oriented-and-functional-programming.json  | @KevinHu-1024   | 0       |
+| 01-front-end-development|base-javascript.json  |  @workcheng  | 10%       |
+| 01-front-end-development|object-oriented-and-functional-programming.json  | @KevinHu-1024   | 10%       |
 | 01-front-end-development|basic-bonfires.json  |    | 0       |
 | 01-front-end-development|json-apis-and-ajax.json  |  @armysheng  |     40%   |
 | 01-front-end-development|intermediate-ziplines.json  |    | 0       |
@@ -82,15 +82,5 @@
 | 04-video-challenges|jslingo.json  |    | 0       |
 | 04-video-challenges|chromedevtools.json  |    | 0       |
 | 04-video-challenges|bigonotation.json  |    | 0       |
-
-各位感兴趣想参与翻译的可以在表格上签上你的大名，
-
-一边学编程、一边练英文、还能帮到人，何乐而不为。
-
-提交方式：
-
-1、fork此项目，创建分支，本地更改后pullrequest。
-
-2、边学习边翻译，翻译好后直接发邮件给我即可(huluoyang@freecodecamp.cn)。
 
 wish you go go go!
