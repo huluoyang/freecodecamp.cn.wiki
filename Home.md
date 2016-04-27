@@ -14,6 +14,7 @@
 
 如何翻译：fork此项目到你的仓库，翻译完成后New pull requst，
          然后Create pull requst,最后写上翻译简要即可。
+
 翻译课程：
 
 打开你的仓库中seed目录里面的challenges目录，修改01-04对应的json文件即可。
