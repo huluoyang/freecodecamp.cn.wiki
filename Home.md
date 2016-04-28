@@ -70,16 +70,16 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 01-front-end-development|bootstrap.json  |  @Hopsken @HQ-Dev  |  30%      |  
 | 01-front-end-development|gear-up-for-success.json  | @jhonny-me    | 100%       |
 | 01-front-end-development|jquery.json  |  @gilldong  | 70%      |
-| 01-front-end-development|basic-ziplines.json  |  @xxks-kkk  | 0       |
+| 01-front-end-development|basic-ziplines.json  |  @huluoyang  | 100%       |
 | 01-front-end-development|base-javascript.json  |  @workcheng  | 10%       |
 | 01-front-end-development|object-oriented-and-functional-programming.json  | @KevinHu-1024   | 10%       |
-| 01-front-end-development|basic-bonfires.json  |    | 0       |
+| 01-front-end-development|basic-bonfires.json  |  @huluoyang  | 0       |
 | 01-front-end-development|json-apis-and-ajax.json  |  @armysheng  |     40%   |
 | 01-front-end-development|intermediate-ziplines.json  |    | 0       |
 | 01-front-end-development|intermediate-bonfires.json  |    | 0       |
 | 01-front-end-development|advanced-bonfires.json  |    | 0       |
 | 01-front-end-development|advanced-ziplines.json  |    | 0       |
-| 01-front-end-development|front-end-development-certificate.json  |  @huluoyang  | 0       |
+| 01-front-end-development|front-end-development-certificate.json  |    | 0       |
 | 02-data-visualization|sass.json  |    | 0       |
 | 02-data-visualization|react.json  |    | 0       |
 | 02-data-visualization|react-projects.json  |    | 0       |
