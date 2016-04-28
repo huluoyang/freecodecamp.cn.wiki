@@ -14,13 +14,13 @@
 
 ## 如何参与翻译？
 
-1、基于github(纯图形化操作、适合git新手)
+1、基于github(图形化操作、适合git新手)
 
 fork此项目到你的github仓库，基于github在线翻译完成后New pull request，
          
 然后Create pull requst，最后写上翻译小节即可。
 
-2、基于git(纯命令行操作、适合git老手)
+2、基于git(命令行操作、适合git老手)
 
 clone此项目到你的本地仓库，基于编辑器或IDE翻译完成后commit提交修改到本地仓库，
 
