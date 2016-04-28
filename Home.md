@@ -12,18 +12,29 @@
 
 如何领取：点击右上角的edit来更改wiki，在下面的表格中签上你的大名。
 
-如何翻译：fork此项目到你的仓库，翻译完成后New pull requst，
-         然后Create pull requst，最后写上翻译简要即可。
+## 如何参与翻译？
+
+1、基于github(纯图形化操作、适合git新手)
+
+fork此项目到你的github仓库，基于github在线翻译完成后New pull request，
+         
+然后Create pull requst，最后写上翻译小节即可。
+
+2、基于git(纯命令行操作、适合git老手)
+
+clone此项目到你的本地仓库，基于编辑器或IDE翻译完成后commit提交修改到本地仓库，
+
+然后push到github仓库，最后发起pull request，写上翻译小节即可。
 
 翻译课程：
 
 打开你的仓库中seed目录里面的challenges目录，修改01-04对应的json文件即可。
 
-类似：https://github.com/huluoyang/freecodecamp.cn/tree/dev/seed/challenges
+目录类似：https://github.com/huluoyang/freecodecamp.cn/tree/dev/seed/challenges
 
-更改课程对应的.json文件中的discription 和 tests 部分即可，title请不要翻译，
+更改课程对应的.json文件中的discription 和 tests 部分即可，
 
-因为title会附加在url后面，如果是中文会有问题。
+title请不要翻译，因为title会附加在url后面，如果是中文会有问题。
 
 另外翻译时请注意标点符号，少一个符号或多一个符号都会解析错误。
 
