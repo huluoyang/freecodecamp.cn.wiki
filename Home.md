@@ -2,7 +2,7 @@
 
 翻译规范：
 
-1、简单词汇可不翻译，例如：freecodecamp、web，保持原样输出即可。
+1、简单词汇可不翻译，例如：freecodecamp、web、class，保持原样输出即可。
 
 2、重点翻译难以理解词汇，例如：portfolio。
 
