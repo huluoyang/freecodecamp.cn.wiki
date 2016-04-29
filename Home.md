@@ -38,11 +38,11 @@ clone此项目到你的本地仓库，基于编辑器或IDE翻译完成后commit
 
 ## 翻译内容
 
-打开你的仓库中seed目录里面的challenges目录，修改01-04对应的json文件即可。
+打开你的仓库中seed目录里面的challenges目录，有00-04五个学期，
 
-目录类似：https://github.com/huluoyang/freecodecamp.cn/tree/dev/seed/challenges
+每个学期里面有很多课程，每个json文件代表一个课程。
 
-更改课程对应的.json文件中的discription 和 tests 部分即可，
+更改课程对应的json文件中的discription和tests部分即可，
 
 title请不要翻译，因为title会附加在url后面，如果是中文会有问题。
 
@@ -77,7 +77,7 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 
 详细进度：
 
-| 课程            | 章节           |  领取人         | 翻译进度
+| 学期            | 课程          |  领取人         | 翻译进度
 | :------------- | :------------- | :------------- | :------------- |
 | 00-getting-started|getting-started.json| @huluoyang       | 100%       |
 | 01-front-end-development|html5-and-css.json  |  @tEgRaT    | 70%       |
