@@ -1,7 +1,6 @@
 欢迎参与翻译志愿者计划，一边学编程、一边练英文、还能帮到人、何乐而不为。
 
 ## 翻译规范：
-
 1、简单词汇原样输出，例如：freecodecamp、web
 
 2、复杂词汇重点翻译，例如：portfolio、palindrome
@@ -21,7 +20,6 @@
 如果一个字符串忽略标点符号、大小写和空格，正反读起来一模一样，那么它就是回文(中文思维)
 
 ## 参与方式
-
 1、基于github(图形化操作、适合git新手)
 
 fork此项目到你的github仓库，基于github在线翻译完成后New pull request，
@@ -35,7 +33,6 @@ clone此项目到你的本地仓库，基于编辑器或IDE翻译完成后commit
 然后push到github仓库，最后发起pull request，写上翻译小节即可。
 
 ## 翻译内容
-
 打开你的仓库中seed目录里面的challenges目录，有00-04五个学期，
 
 每个学期里面有很多课程，每个json文件代表一个课程。
@@ -75,9 +72,13 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 
 ## 如果一个课程有多个领取人，如何避免重复翻译？
 @huluoyang曾经领取了html5-and-css.json，随后@tEgRaT也加入了这个课程翻译。
+
 @huluoyang在每次翻译前都git pull，翻译后都git push，把自己的翻译进度实时更新在github上。
+
 @tEgRaT也一样，每次沿着彼此已经完成的章节来翻译，所以从没出现翻译重复情况。
+
 反之，如果@huluoyang每次翻译后都不git push，就把进度保持在本地。
+
 那@tEgRaT肯定不知道@huluoyang的翻译进度，这样肯定会出现重复翻译。
 
 | 学期            | 课程          |  领取人         | 翻译进度
