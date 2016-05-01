@@ -103,11 +103,11 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 01-front-end-development|object-oriented-and-functional-programming.json  | @KevinHu-1024   | 10%       |
 | 01-front-end-development|basic-bonfires.json  |  @huluoyang  | 100%       |
 | 01-front-end-development|json-apis-and-ajax.json  |  @armysheng  |     100%   |
-| 01-front-end-development|intermediate-ziplines.json  |    | 0       |
+| 01-front-end-development|intermediate-ziplines.json  |  @huluoyang  | 0  0     |
 | 01-front-end-development|intermediate-bonfires.json  |    | 0       |
 | 01-front-end-development|advanced-bonfires.json  |    | 0       |
 | 01-front-end-development|advanced-ziplines.json  |    | 0       |
-| 01-front-end-development|front-end-development-certificate.json  | jhonny-me   | 100%       |
+| 01-front-end-development|front-end-development-certificate.json  | @jhonny-me   | 100%       |
 | 02-data-visualization|sass.json  |    | 0       |
 | 02-data-visualization|react.json  |    | 0       |
 | 02-data-visualization|react-projects.json  |    | 0       |
