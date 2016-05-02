@@ -94,7 +94,7 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 学期            | 课程          |  领取人         | 翻译进度
 | :------------- | :------------- | :------------- | :------------- |
 | 00-getting-started|getting-started.json| @huluoyang       | 100%       |
-| 01-front-end-development|html5-and-css.json  |  @tEgRaT    | 90%       |
+| 01-front-end-development|html5-and-css.json  |  @tEgRaT    | 100%       |
 | 01-front-end-development|bootstrap.json  |  @Hopsken @HQ-Dev  |  100%      |  
 | 01-front-end-development|gear-up-for-success.json  | @jhonny-me    | 100%       |
 | 01-front-end-development|jquery.json  |  @gilldong  | 70%      |
