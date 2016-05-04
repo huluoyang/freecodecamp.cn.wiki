@@ -99,12 +99,12 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 01-front-end-development|gear-up-for-success.json  | @jhonny-me    | 100%       |
 | 01-front-end-development|jquery.json  |  @gilldong  | 70%      |
 | 01-front-end-development|basic-ziplines.json  |  @huluoyang  | 100%       |
-| 01-front-end-development|base-javascript.json  |  @workcheng  | 16%       |
+| 01-front-end-development|base-javascript.json  |  @workcheng  | 31%       |
 | 01-front-end-development|object-oriented-and-functional-programming.json  | @KevinHu-1024   | 10%       |
 | 01-front-end-development|basic-bonfires.json  |  @huluoyang  | 100%       |
 | 01-front-end-development|json-apis-and-ajax.json  |  @armysheng  |     100%   |
-| 01-front-end-development|intermediate-ziplines.json  |  @huluoyang  | 0  0     |
-| 01-front-end-development|intermediate-bonfires.json  |  @tEgRaT  | 0       |
+| 01-front-end-development|intermediate-ziplines.json  |  @huluoyang  | 10%     |
+| 01-front-end-development|intermediate-bonfires.json  |  @tEgRaT  | 10%       |
 | 01-front-end-development|advanced-bonfires.json  |    | 0       |
 | 01-front-end-development|advanced-ziplines.json  |    | 0       |
 | 01-front-end-development|front-end-development-certificate.json  | @jhonny-me   | 100%       |
