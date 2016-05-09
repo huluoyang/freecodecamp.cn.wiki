@@ -91,9 +91,9 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 02-data-visualization|d3.json  |    | 0       |
 | 02-data-visualization|data-visualization-projects.json  |    | 0       |
 | 02-data-visualization|data-visualization-certificate.json  |    | 0       |
-| 03-back-end-development|automated-testing-and-debugging.json  | @jerrybendy   | 0       |
-| 03-back-end-development|git.json  |    | 0       |
-| 03-back-end-development|nodejs-and-express.json  |    | 0       |
+| 03-back-end-development|automated-testing-and-debugging.json  | @jerrybendy   | 100%       |
+| 03-back-end-development|git.json  | @jerrybendy   | 0       |
+| 03-back-end-development|nodejs-and-express.json  | @jerrybendy   | 0       |
 | 03-back-end-development|mongodb.json  |    | 0       |
 | 03-back-end-development|api-projects.json  |    | 0       |
 | 03-back-end-development|dynamic-web-application.json  |    | 0       |
