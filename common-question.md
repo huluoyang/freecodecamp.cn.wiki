@@ -1,7 +1,7 @@
 ## 一、CSS优先级
 优先级指的是同时有多个样式作用在一个元素上时，元素根据什么规则来应用样式。
 
-总的规则就是：important!>id>class>element
+总的规则就是：!important>id>class>element
 
 import-a-google-font小节中如何让h2元素的字体为Lobster，但同时让p元素的字体保持为Monospace呢？
 
