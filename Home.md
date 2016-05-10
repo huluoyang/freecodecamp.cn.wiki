@@ -74,9 +74,9 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 01-front-end-development|html5-and-css.json  |  @tEgRaT    | 100%       |
 | 01-front-end-development|bootstrap.json  |  @Hopsken @HQ-Dev  |  100%      |  
 | 01-front-end-development|gear-up-for-success.json  | @jhonny-me    | 100%       |
-| 01-front-end-development|jquery.json  |  @gilldong  | 70%      |
+| 01-front-end-development|jquery.json  |  @gilldong @huluoyang  | 100%      |
 | 01-front-end-development|basic-ziplines.json  |  @huluoyang  | 100%       |
-| 01-front-end-development|base-javascript.json  |  @workcheng  | 31%       |
+| 01-front-end-development|base-javascript.json  |  @workcheng  | 50%       |
 | 01-front-end-development|object-oriented-and-functional-programming.json  | @KevinHu-1024   | 100%       |
 | 01-front-end-development|basic-bonfires.json  |  @huluoyang  | 100%       |
 | 01-front-end-development|json-apis-and-ajax.json  |  @armysheng  |     100%   |
