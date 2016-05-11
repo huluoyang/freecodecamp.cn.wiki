@@ -20,7 +20,7 @@
 
 下面说下[simple-json](https://github.com/huluoyang/freecodecamp.cn/blob/dev/simple-json.js)这个工具的几个实现难点。
 
-1、如何去掉{}中多余的几个字段？
+1、如何去掉{}中多余的字段？
 
 起初我是想采取正则的方式，无解。
 
