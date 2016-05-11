@@ -18,7 +18,7 @@
 
 以html5-and-css.json为例，简化前5025行，简化后2863行，减少了44%，不可思议啊。
 
-下面说下simple-json这个工具的几个实现难点。
+下面说下[simple-json](https://github.com/huluoyang/freecodecamp.cn/blob/dev/simple-json.js)这个工具的几个实现难点。
 
 1、如何去掉{}中多余的几个字段？
 
