@@ -101,7 +101,7 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 04-video-challenges|computer-basics.json  |    | 0       |
 | 04-video-challenges|dom.json  |    | 0       |
 | 04-video-challenges|jslingo.json  |    | 0       |
-| 04-video-challenges|chromedevtools.json  |    | 0       |
+| 04-video-challenges|chromedevtools.json  |  @William-Sang  | 0       |
 | 04-video-challenges|bigonotation.json  |    | 0       |
 
 wish you go go go!
