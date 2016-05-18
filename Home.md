@@ -85,18 +85,18 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 01-front-end-development|advanced-bonfires.json  |    | 0       |
 | 01-front-end-development|advanced-ziplines.json  |    | 0       |
 | 01-front-end-development|front-end-development-certificate.json  | @jhonny-me   | 100%       |
-| 02-data-visualization|sass.json  |    | 0       |
-| 02-data-visualization|react.json  |    | 0       |
+| 02-data-visualization|sass.json  |    | 无需翻译       |
+| 02-data-visualization|react.json  |    | 无需翻译       |
 | 02-data-visualization|react-projects.json  |    | 0       |
-| 02-data-visualization|d3.json  |    | 0       |
+| 02-data-visualization|d3.json  |    | 无需翻译       |
 | 02-data-visualization|data-visualization-projects.json  |    | 0       |
 | 02-data-visualization|data-visualization-certificate.json  |    | 0       |
 | 03-back-end-development|automated-testing-and-debugging.json  | @jerrybendy   | 100%       |
-| 03-back-end-development|git.json  | @jerrybendy   | 0       |
-| 03-back-end-development|nodejs-and-express.json  | @jerrybendy   | 25%       |
+| 03-back-end-development|git.json  | @jerrybendy   | 100%       |
+| 03-back-end-development|nodejs-and-express.json  | @jerrybendy   | 100%       |
 | 03-back-end-development|mongodb.json  |  @liangyulai  | 100%       |
 | 03-back-end-development|api-projects.json  |  @liangyulai  |  0  |
-| 03-back-end-development|dynamic-web-application.json  |    | 0       |
+| 03-back-end-development|dynamic-web-application.json  | @jerrybendy   | 0%       |
 | 03-back-end-development|back-end-development.json  |    | 0       |
 | 04-video-challenges|computer-basics.json  |  @zjt-github  | 15%       |
 | 04-video-challenges|dom.json  |  @workcheng  | 100%       |
