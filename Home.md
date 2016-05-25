@@ -80,7 +80,7 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 01-front-end-development|object-oriented-and-functional-programming.json  | @KevinHu-1024   | 100%       |
 | 01-front-end-development|basic-bonfires.json  |  @huluoyang  | 100%       |
 | 01-front-end-development|json-apis-and-ajax.json  |  @armysheng  |     100%   |
-| 01-front-end-development|intermediate-ziplines.json  |  @huluoyang  | 10%     |
+| 01-front-end-development|intermediate-ziplines.json  |  @huluoyang  | 100%     |
 | 01-front-end-development|intermediate-bonfires.json  |  @tEgRaT  | 10%       |
 | 01-front-end-development|advanced-bonfires.json  |  @xuesea  | 100%      |
 | 01-front-end-development|advanced-ziplines.json  |  @erniesg       | 0%
