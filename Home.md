@@ -100,7 +100,7 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 03-back-end-development|back-end-development.json  |    | 0       |
 | 04-video-challenges|computer-basics.json  |  @zjt-github  | 35%       |
 | 04-video-challenges|dom.json  |  @workcheng  | 100%       |
-| 04-video-challenges|jslingo.json  |  @slimwang  | 0       |
+| 04-video-challenges|jslingo.json  |  @slimwang  | 33%       |
 | 04-video-challenges|chromedevtools.json  |  @William-Sang  | 100%       |
 | 04-video-challenges|bigonotation.json  |  @Secretmm  | 10%       |
 
