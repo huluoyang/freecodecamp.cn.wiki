@@ -68,6 +68,8 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 
 进度要求：任务分解很重要，坚持每天翻译一部分，并在下面的表格中更新你的翻译进度。
 
+团队合作：任务有难易，看到进度非常缓慢的可以自行申领该章节，同时我会剔除掉原来的申领人。
+
 | 学期            | 课程          |  领取人         | 翻译进度
 | :------------- | :------------- | :------------- | :------------- |
 | 00-getting-started|getting-started.json| @huluoyang       | 100%       |
@@ -83,7 +85,7 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 01-front-end-development|intermediate-ziplines.json  |  @huluoyang  | 100%     |
 | 01-front-end-development|intermediate-bonfires.json  |  @tEgRaT  | 10%       |
 | 01-front-end-development|advanced-bonfires.json  |  @xuesea  | 100%      |
-| 01-front-end-development|advanced-ziplines.json  |  @erniesg       | 0%
+| 01-front-end-development|advanced-ziplines.json  |       | 0%
 | 01-front-end-development|front-end-development-certificate.json  | @jhonny-me   | 100%       |
 | 02-data-visualization|sass.json  |    | 无需翻译       |
 | 02-data-visualization|react.json  |    | 无需翻译       |
