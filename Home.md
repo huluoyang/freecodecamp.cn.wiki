@@ -104,6 +104,6 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 04-video-challenges|dom.json  |  @workcheng  | 100%       |
 | 04-video-challenges|jslingo.json  |  @slimwang  | 100%       |
 | 04-video-challenges|chromedevtools.json  |  @William-Sang  | 100%       |
-| 04-video-challenges|bigonotation.json  |  @Secretmm  | 10%       |
+| 04-video-challenges|bigonotation.json  |  @Secretmm  | 50%       |
 
 wish you go go go!
