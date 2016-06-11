@@ -16,7 +16,7 @@
 
 数据同步的脚本在这里：[dataAsync.js](https://github.com/huluoyang/freecodecamp.cn/blob/dev/dataAsync.js)
 
-各位需要的同学请把你的英文社区用户名和中文社区用户名分别发给我，
+各位需要同步的同学请把你的英文社区用户名和中文社区用户名分别发给我，
 
 如果你还没有中文社区用户名，请先通过github登录来获取用户名。
 
