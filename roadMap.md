@@ -1,4 +1,4 @@
-[freecodecamp中文社区](freecodecamp.cn)的发展路径。
+[freecodecamp中文社区](https://freecodecamp.cn)的发展路径。
 
 首先要解决的是可读性问题，即中文翻译；
 
