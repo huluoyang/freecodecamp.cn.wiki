@@ -1,7 +1,7 @@
 欢迎参与翻译志愿者计划，一边学编程、一边练英文、还能帮到人、何乐而不为。
 
 ## 翻译规范：
-1、简单词汇原样输出，例如：freecodecamp、web
+1、简单词汇原样输出，例如：freecodecamp、web、true、false
 
 2、复杂词汇重点翻译，例如：portfolio、palindrome
 
@@ -85,7 +85,7 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 01-front-end-development|intermediate-ziplines.json  |  @huluoyang  | 100%     |
 | 01-front-end-development|intermediate-bonfires.json  |  @tEgRaT  | 100%       |
 | 01-front-end-development|advanced-bonfires.json  |  @xuesea  | 100%      |
-| 01-front-end-development|advanced-ziplines.json  |       | 0%
+| 01-front-end-development|advanced-ziplines.json  |  @jerrybendy    | 0%
 | 01-front-end-development|front-end-development-certificate.json  | @jhonny-me   | 100%       |
 | 02-data-visualization|sass.json  |    | 无需翻译       |
 | 02-data-visualization|react.json  |    | 无需翻译       |
