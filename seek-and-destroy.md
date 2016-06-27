@@ -44,7 +44,6 @@ destroyer([1, 2, 3, 1, 2, 3], 2, 3);
 3、用javascript ES6版本中的Array.from() + ES7版本中的Array.includes()
 ```
 function destroyer(arr) {
-// Remove all the values
   var args = Array.from(arguments); //把实参arguments转化为数组args
   args.shift(); //通过数组的shift()方法去掉第一个元素[1,2,3,1,2,3]，获得剩余的数组[2,3]
   return arr.filter(function(x) { //通过数组的filter()方法来迭代数组所有的元素，x代表每次迭代的元素
