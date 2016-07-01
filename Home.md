@@ -106,12 +106,21 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 04-video-challenges|chromedevtools.json  |  @William-Sang  | 100%       |
 | 04-video-challenges|bigonotation.json  |  @Secretmm  | 100%       |
 | 04-video-challenges|accessibility.json  |    | 0%       |
-| 04-video-challenges|accessibility.json  |    | 0%       |
-| 04-video-challenges|accessibility.json  |    | 0%       |
-| 04-video-challenges|accessibility.json  |    | 0%       |
-| 04-video-challenges|accessibility.json  |    | 0%       |
-| 04-video-challenges|accessibility.json  |    | 0%       |
-| 04-video-challenges|accessibility.json  |    | 0%       |
+| 04-video-challenges|agile.json  |    | 0%       |
+| 04-video-challenges|computer-science.json  |    | 0%       |
+| 04-video-challenges|data-visualization.json  |    | 0%       |
+| 04-video-challenges|devops.json  |    | 0%       |
+| 04-video-challenges|embedded-and-internet-of-things.json  |    | 0%       |
+| 04-video-challenges|game-development.json  |    | 0%       |
+| 04-video-challenges|gamification.json  |    | 0%       |
+| 04-video-challenges|machine-learning.json  |    | 0%       |
+| 04-video-challenges|math-for-programmers.json |    | 0%       |
+| 04-video-challenges|mobile-javascript-development.json  |    | 0%       |
+| 04-video-challenges|software-engineering-principles.json  |    | 0%       |
+| 04-video-challenges|statistics.json |    | 0%       |
+| 04-video-challenges|tools.json  |    | 0%       |
+| 04-video-challenges|user-experience-design.json |    | 0%       |
+| 04-video-challenges|visual-design.json |    | 0%       |
 | all-stories|testimonials.json  |  @tEgRaT  | 100%       |
 
 wish you go go go!
