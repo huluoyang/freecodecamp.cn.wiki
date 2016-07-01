@@ -29,7 +29,7 @@ function findLongestWord(str) {
 }
 findLongestWord("The quick brown fox jumped over the lazy dog");
 ```
-3、最容易想到的答案
+3、最容易的答案
 
 解题思路：用for循环来遍历数组，生成一个新的数字数组，不采用apply方式，而采用数组排序的方式找到数字数组中最大的值。
 ```
@@ -47,6 +47,7 @@ function findLongestWord(str) {
 }
 findLongestWord("The quick brown fox jumped over the lazy dog");
 ```
+4、最复杂的答案
 
 解题思路：用for循环来遍历数组，生成一个新的数字数组，不采用apply方式，而采用冒泡排序的方式找到数字数组中最大的值。
 ```
