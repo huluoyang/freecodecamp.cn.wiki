@@ -6,7 +6,7 @@
 
 1、最简洁的答案
 
-解题思路：用map来映射字符串数组，返回一个数字数组，最后通过apply(此处不能用call)的方式把数组传入Math.max()中。
+解题思路：用map来映射字符串数组，返回一个数字数组，最后通过apply的方式把数组传入Math.max()中。
 ```
 function findLongestWord(str) {
   var arr=str.split(" ").map(function(ele){return ele.length;});
@@ -17,7 +17,7 @@ findLongestWord("The quick brown fox jumped over the lazy dog");
 
 2、最普遍的答案
 
-解题思路：用for循环来遍历数组，生成一个新的数字数组，最后也是通过apply(此处不能用call)的方式把数组传入Math.max()中。
+解题思路：用for循环来遍历数组，生成一个新的数字数组，最后也是通过apply的方式把数组传入Math.max()中。
 ```
 function findLongestWord(str) {
  var arr=str.split(" ");
