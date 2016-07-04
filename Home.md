@@ -85,7 +85,7 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 01-front-end-development|intermediate-ziplines.json  |  @huluoyang  | 100%     |
 | 01-front-end-development|intermediate-bonfires.json  |  @tEgRaT  | 100%       |
 | 01-front-end-development|advanced-bonfires.json  |  @xuesea  | 100%      |
-| 01-front-end-development|advanced-ziplines.json  |  @jerrybendy    | 0%
+| 01-front-end-development|advanced-ziplines.json  |  @jerrybendy    | 100%
 | 01-front-end-development|front-end-development-certificate.json  | @jhonny-me   | 100%       |
 | 02-data-visualization|sass.json  |    | 无需翻译       |
 | 02-data-visualization|react.json  |    | 无需翻译       |
