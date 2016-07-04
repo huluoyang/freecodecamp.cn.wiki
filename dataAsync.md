@@ -18,6 +18,14 @@
 
 各位需要同步的同学请把你的英文社区用户名和中文社区用户名分别发给我，
 
-如果你还没有中文社区用户名，请先通过github登录来获取用户名。
+如果你还没有中文社区用户名，请先通过github登录freecodecamp.cn来获取自己用户名。
 
 类似：freecodecamp.cn/huluoyang  其中huluoyang就是我的用户名。
+
+7月4日更新
+
+感谢小伙伴[@baoniu](https://github.com/baoniu)的反馈，让我意识到dataAsync.js的局限性。
+
+dataAsync.js 只能同步challengeMap的数据，但并不是用户完成的所有任务都显示在challengeMap上。
+
+鉴于数据同步功能操作复杂、耗时繁琐、容易出错，所以只为每个用户提供一次数据同步服务，请各位谅解。
