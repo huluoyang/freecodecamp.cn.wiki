@@ -16,18 +16,20 @@
 
 数据同步的脚本在这里：[dataAsync.js](https://github.com/huluoyang/freecodecamp.cn/blob/dev/dataAsync.js)
 
-各位需要同步的同学请在下面留言区写上你的英文社区用户名和中文社区用户名。
+各位需要同步的同学请把你的英文社区用户名和中文社区用户名发邮件给我：huluoyang@gmail.com
 
-如果你还没有中文社区用户名，请先通过github登录freecodecamp.cn来获取自己用户名。
+如果你还没有中文社区用户名，请先通过github登录freecodecamp.cn。
 
-类似：freecodecamp.cn/huluoyang  其中huluoyang就是我的用户名。
+找到类似：freecodecamp.cn/huluoyang的浏览器地址栏，其中huluoyang就是我的用户名。
 
 7月4日更新
 
 感谢小伙伴[@baoniu](https://github.com/baoniu)的反馈，让我意识到dataAsync.js的局限性。
 
-数据同步脚本只能同步challengeMap的数据，但并不是用户完成的所有任务都显示在challengeMap上。
+数据同步只能同步challengeMap的数据，但并不是用户完成的所有任务都显示在challengeMap上。
 
-鉴于数据同步脚本操作复杂、耗时繁琐、容易出错，所以只为高级用户(学分大于150)提供一次数据同步服务，请各位谅解。
+鉴于数据同步操作复杂、耗时繁琐、容易出错，
 
-学分不到150的同学就不要留言了，建议重新复习一篇。
+所以只为中高级用户(学分大于150)提供一次数据同步服务，请各位谅解。
+
+初级用户(学分不到150)的同学就不要发邮件给我了，建议重新做一遍题目，复习是不可缺乏的学习步骤。
