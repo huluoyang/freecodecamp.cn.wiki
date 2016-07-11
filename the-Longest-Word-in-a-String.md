@@ -15,7 +15,7 @@ function findLongestWord(str) {
 findLongestWord("The quick brown fox jumped over the lazy dog");
 ```
 
-利用ES6的```rest operator```和```arrow function```进一步简化：
+利用ES6的```spread operator```和```arrow function```进一步简化：
 
 ```javascript
 function findLongestWord(str){
