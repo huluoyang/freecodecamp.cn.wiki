@@ -15,6 +15,14 @@ function findLongestWord(str) {
 findLongestWord("The quick brown fox jumped over the lazy dog");
 ```
 
+利用ES6的```rest operator```和```arrow function```进一步简化：
+
+```javascript
+function findLongestWord(str){
+    return Math.max(...str.split(/ +|,\./).map(v => v.length ));
+}
+```
+
 2、最普遍的答案
 
 解题思路：用for循环来遍历数组，生成一个新的数字数组，最后也是通过apply的方式把数组传入Math.max()中。
