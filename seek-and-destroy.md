@@ -41,7 +41,15 @@ function destroyer(arr) {
 } 
 destroyer([1, 2, 3, 1, 2, 3], 2, 3);
 ```
-3、用javascript ES6版本中的Array.from() + ES7版本中的Array.includes()
+3、用javascript ES5版本中的Array.filter() + ES5中的indexOf + ES6中的Rest parameters + ES6中的Arrow Function
+```javascript
+function destroyer(arr,...restArgs) {
+  return arr.filter(ele => {
+      return restArgs.indexOf(ele) === -1
+  });
+} 
+```
+4、用javascript ES6版本中的Array.from() + ES7版本中的Array.includes()
 ```
 function destroyer(arr) {
   var args = Array.from(arguments); //把实参arguments转化为数组args
