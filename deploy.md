@@ -5,6 +5,7 @@
 代码都是一样的，效果却不一致，这种问题经常让人非常崩溃。
 
 举例：
+
 开发环境中Bug弹出框中的按钮（求助，我发现了一个bug）指向的是[中文社区](https://github.com/huluoyang/freecodecamp.cn/wiki/Help-I've-Found-a-Bug);
 
 线上环境中Bug弹出框中的按钮（求助，我发现了一个bug）指向的是[英文社区](https://github.com/freecodecamp/freecodecamp/wiki/Help-I've-Found-a-Bug);
