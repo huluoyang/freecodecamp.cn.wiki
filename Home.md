@@ -88,10 +88,10 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 01-front-end-development|advanced-ziplines.json  |  @jerrybendy    | 100%
 | 01-front-end-development|front-end-development-certificate.json  | @jhonny-me   | 100%       |
 | 01-front-end-development|commit.json  | @breakpoint1025   | 100%       |
-| 02-data-visualization|sass.json  |    | 无需翻译       |
-| 02-data-visualization|react.json  |    | 无需翻译       |
+| 02-data-visualization|sass.json  |    | 秋季上线，敬请期待       |
+| 02-data-visualization|react.json  |    |   秋季上线，敬请期待     |
 | 02-data-visualization|react-projects.json  |  @KevinHu-1024  | 100%       |
-| 02-data-visualization|d3.json  |    | 无需翻译       |
+| 02-data-visualization|d3.json  |    | 秋季上线，敬请期待       |
 | 02-data-visualization|data-visualization-projects.json  |  @liangyulai  | 100%       |
 | 02-data-visualization|data-visualization-certificate.json  |  @athanzhang  | 0       |
 | 03-back-end-development|automated-testing-and-debugging.json  | @jerrybendy   | 100%       |
@@ -106,22 +106,6 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 | 04-video-challenges|jslingo.json  |  @slimwang  | 100%       |
 | 04-video-challenges|chromedevtools.json  |  @William-Sang  | 100%       |
 | 04-video-challenges|bigonotation.json  |  @Secretmm  | 100%       |
-| 04-video-challenges|accessibility.json  |    | 0%       |
-| 04-video-challenges|agile.json  |    | 0%       |
-| 04-video-challenges|computer-science.json  |    | 0%       |
-| 04-video-challenges|data-visualization.json  |    | 0%       |
-| 04-video-challenges|devops.json  |    | 0%       |
-| 04-video-challenges|embedded-and-internet-of-things.json  |    | 0%       |
-| 04-video-challenges|game-development.json  |    | 0%       |
-| 04-video-challenges|gamification.json  |    | 0%       |
-| 04-video-challenges|machine-learning.json  |    | 0%       |
-| 04-video-challenges|math-for-programmers.json |    | 0%       |
-| 04-video-challenges|mobile-javascript-development.json  |    | 0%       |
-| 04-video-challenges|software-engineering-principles.json  |    | 0%       |
-| 04-video-challenges|statistics.json |    | 0%       |
-| 04-video-challenges|tools.json  |    | 0%       |
-| 04-video-challenges|user-experience-design.json |    | 0%       |
-| 04-video-challenges|visual-design.json |    | 0%       |
 | all-stories|testimonials.json  |  @tEgRaT  | 100%       |
 
 wish you go go go!
