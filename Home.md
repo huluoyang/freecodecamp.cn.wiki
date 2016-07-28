@@ -72,40 +72,40 @@ title请不要翻译，因为title会附加在url后面，如果是中文会有�
 
 | 学期            | 课程          |  领取人         | 翻译进度
 | :------------- | :------------- | :------------- | :------------- |
-| 00-getting-started|getting-started.json| @huluoyang       | 100%       |
-| 01-front-end-development|html5-and-css.json  |  @tEgRaT    | 100%       |
-| 01-front-end-development|bootstrap.json  |  @Hopsken @HQ-Dev  |  100%      |  
-| 01-front-end-development|gear-up-for-success.json  | @jhonny-me    | 100%       |
-| 01-front-end-development|jquery.json  |  @gilldong @huluoyang  | 100%      |
-| 01-front-end-development|basic-ziplines.json  |  @huluoyang  | 100%       |
-| 01-front-end-development|base-javascript.json  |  @workcheng  | 100%       |
-| 01-front-end-development|object-oriented-and-functional-programming.json  | @KevinHu-1024   | 100%       |
-| 01-front-end-development|basic-bonfires.json  |  @huluoyang  | 100%       |
-| 01-front-end-development|json-apis-and-ajax.json  |  @armysheng  |     100%   |
-| 01-front-end-development|intermediate-ziplines.json  |  @huluoyang  | 100%     |
-| 01-front-end-development|intermediate-bonfires.json  |  @tEgRaT  | 100%       |
-| 01-front-end-development|advanced-bonfires.json  |  @xuesea  | 100%      |
-| 01-front-end-development|advanced-ziplines.json  |  @jerrybendy    | 100%
-| 01-front-end-development|front-end-development-certificate.json  | @jhonny-me   | 100%       |
-| 01-front-end-development|commit.json  | @breakpoint1025   | 100%       |
-| 02-data-visualization|sass.json  |    | 秋季上线，敬请期待       |
-| 02-data-visualization|react.json  |    |   秋季上线，敬请期待     |
-| 02-data-visualization|react-projects.json  |  @KevinHu-1024  | 100%       |
-| 02-data-visualization|d3.json  |    | 秋季上线，敬请期待       |
-| 02-data-visualization|data-visualization-projects.json  |  @liangyulai  | 100%       |
-| 02-data-visualization|data-visualization-certificate.json  |  @athanzhang  | 0       |
-| 03-back-end-development|automated-testing-and-debugging.json  | @jerrybendy   | 100%       |
-| 03-back-end-development|git.json  | @jerrybendy   | 100%       |
-| 03-back-end-development|nodejs-and-express.json  | @jerrybendy   | 100%       |
-| 03-back-end-development|mongodb.json  |  @liangyulai  | 100%       |
-| 03-back-end-development|api-projects.json  |  @liangyulai  |  100%  |
-| 03-back-end-development|dynamic-web-application.json  | @jerrybendy @Leodhy   | 100%       |
-| 03-back-end-development|back-end-development.json  |    | 0       |
-| 04-video-challenges|computer-basics.json  |  @zjt-github  | 100%       |
-| 04-video-challenges|dom.json  |  @workcheng  | 100%       |
-| 04-video-challenges|jslingo.json  |  @slimwang  | 100%       |
-| 04-video-challenges|chromedevtools.json  |  @William-Sang  | 100%       |
-| 04-video-challenges|bigonotation.json  |  @Secretmm  | 100%       |
-| all-stories|testimonials.json  |  @tEgRaT  | 100%       |
+| 00-getting-started|getting-started.json| [@huluoyang](https://github.com/huluoyang)       | 100%       |
+| 01-front-end-development|html5-and-css.json  |  [@tEgRaT](https://github.com/tEgRaT)    | 100%       |
+| 01-front-end-development|bootstrap.json  |[@Hopsken](https://github.com/Hopsken) [@HQ-Dev](https://github.com/HQ-Dev)|  100%      |  
+| 01-front-end-development|gear-up-for-success.json  | [@jhonny-me](https://github.com/jhonny-me)    | 100%       |
+| 01-front-end-development|jquery.json  |  [@gilldong](https://github.com/gilldong) [@huluoyang](https://github.com/huluoyang)  | 100%      |
+| 01-front-end-development|basic-ziplines.json  |  [@huluoyang](https://github.com/huluoyang)  | 100%       |
+| 01-front-end-development|base-javascript.json  |  [@workcheng](https://github.com/workcheng)  | 100%       |
+| 01-front-end-development|object-oriented-and-functional-programming.json  | [@KevinHu-1024](https://github.com/KevinHu-1024)   | 100%       |
+| 01-front-end-development|basic-bonfires.json  |  [@huluoyang](https://github.com/huluoyang)  | 100%       |
+| 01-front-end-development|json-apis-and-ajax.json  |  [@armysheng](https://github.com/armysheng)  |     100%   |
+| 01-front-end-development|intermediate-ziplines.json  |  [@huluoyang](https://github.com/huluoyang) | 100%     |
+| 01-front-end-development|intermediate-bonfires.json  |  [@tEgRaT](https://github.com/tEgRaT) | 100%       |
+| 01-front-end-development|advanced-bonfires.json  |  [@xuesea](https://github.com/xuesea)  | 100%      |
+| 01-front-end-development|advanced-ziplines.json  |  [@jerrybendy](https://github.com/jerrybendy)    | 100%
+| 01-front-end-development|front-end-development-certificate.json |[@jhonny-me](https://github.com/jhonny-me)| 100%       |
+| 01-front-end-development|commit.json  | [@breakpoint1025](https://github.com/breakpoint1025)   | 100%       |
+| 02-data-visualization|sass.json  |  秋季上线  | 敬请期待       |
+| 02-data-visualization|react.json  |  秋季上线  |   敬请期待     |
+| 02-data-visualization|react-projects.json  |  [@KevinHu-1024](https://github.com/KevinHu-1024)  | 100%       |
+| 02-data-visualization|d3.json  |  秋季上线  | 敬请期待       |
+| 02-data-visualization|data-visualization-projects.json  |  [@liangyulai](https://github.com/liangyulai)  | 100%       |
+| 02-data-visualization|data-visualization-certificate.json  |  [@athanzhang](https://github.com/athanzhang)  | 100%       |
+| 03-back-end-development|automated-testing-and-debugging.json  | [@jerrybendy](https://github.com/jerrybendy)| 100%       |
+| 03-back-end-development|git.json  | [@jerrybendy](https://github.com/jerrybendy)   | 100%       |
+| 03-back-end-development|nodejs-and-express.json  | [@jerrybendy](https://github.com/jerrybendy)   | 100%       |
+| 03-back-end-development|mongodb.json  |  [@liangyulai](https://github.com/liangyulai) | 100%       |
+| 03-back-end-development|api-projects.json  |  [@liangyulai](https://github.com/liangyulai) |  100%  |
+| 03-back-end-development|dynamic-web-application.json  | [@jerrybendy](https://github.com/jerrybendy) [@Leodhy](https://github.com/Leodhy)   | 100%       |
+| 03-back-end-development|back-end-development.json  |  [@Leodhy](https://github.com/Leodhy) | 100%       |
+| 04-video-challenges|computer-basics.json  |  [@zjt-github](https://github.com/zjt-github)  | 100%       |
+| 04-video-challenges|dom.json  |  [@workcheng](https://github.com/workcheng) | 100%       |
+| 04-video-challenges|jslingo.json  |  [@slimwang](https://github.com/slimwang)  | 100%       |
+| 04-video-challenges|chromedevtools.json  |  [@William-Sang](https://github.com/William-Sang)  | 100%       |
+| 04-video-challenges|bigonotation.json  |  [@Secretmm](https://github.com/Secretmm)  | 100%       |
+| all-stories|testimonials.json  |  [@tEgRaT](https://github.com/tEgRaT) | 100%       |
 
 wish you go go go!
