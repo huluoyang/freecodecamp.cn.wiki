@@ -75,7 +75,7 @@ i=0时，h在first中能找到，此时return true。
 
 i=0时，h在first中能找到，此时i++，i=1时，e在first中能找到，
 
-此时i++，i=2时，y在first中找不到，此时函数返回return。
+此时i++，i=2时，y在first中找不到，此时函数返回false。
 
 也就说return true应该放在for循环的外面，排除所有false结果后，才返回true。
 
