@@ -21,11 +21,21 @@
 
 问题发现：前端js加载耗时过长。
 
-![首页加载速度还可以](http://7xo9le.com1.z0.glb.clouddn.com/fcc-performance-1.png)
 
-![课程页加载速度缓慢](http://7xo9le.com1.z0.glb.clouddn.com/fcc-performance-2.png)
+![首页加载速度还可以](https://github.com/huluoyang/freecodecamp.cn/blob/dev/public/images/fcc-performance-1.png)
+
+首页加载速度还可以
+***
+
+![课程页加载速度缓慢](https://github.com/huluoyang/freecodecamp.cn/blob/dev/public/images/fcc-performance-2.png)
+
+课程页加载速度缓慢
 
 vendor-challenges-da14e37495.js 大小1.2MB 加载用时43.61秒，这个js不加载完毕，无法点击前进按钮。
+
+这个js文件的大小仅为1.2MB，为何加载需要用时43.61秒呢？
+
+
 
 当前这个引导页将后面几张ppt的图片都一次都加载完成了，上图可以看见一张400kb的图片用时24秒。
 
