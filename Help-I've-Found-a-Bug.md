@@ -19,7 +19,7 @@ the window alert me pass
 
 此题要求添加bounce反弹效果，但单纯的bounce是没有反弹效果的，
 
-前面必须先添加annimated动画。
+前面必须先添加animated动画。
 
 所以正确如下：
 
