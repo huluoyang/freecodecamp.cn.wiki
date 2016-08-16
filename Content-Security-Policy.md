@@ -17,7 +17,7 @@ Web领域的知识博大精深，搞Web开发也几年了，我还是头一次�
 
 3、添加七牛CDN。
 
-本机测试OK，测试环境测试OK，但上线后控制台会报错，js无法成功加载。
+本机测试OK，测试环境OK，但上线后控制台会报错，js无法成功加载。
 
 测试环境：http://45.78.62.30:3000/challenges/use-responsive-design-with-bootstrap-fluid-containers
 
