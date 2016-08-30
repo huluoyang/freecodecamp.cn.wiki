@@ -10,9 +10,17 @@ Title Case a Sentence 的中文意思大致为：让句子中每个单词首字�
 
 3、String.toLowerCase()  // 把字符串转化为小写
 
-注意：js中只有字符串类型，并不像java语言一样还有字符类型。
+注意：
 
-所以首字母大写：word.charAt(0).toUpperCase()等同于：word[0].toUpperCase()。
+1、js中只有字符串类型，并不像java语言一样还有字符类型。所以js中字符和字符串一样，都可以直接操作。
+
+2、js中万物皆对象，字符串也是对象，所以它才会具有对应的length属性和toUpperCase方法。
+
+3、字符串和数组非常类似，因为它们本质上都是序列，只是存储的值不同，数组存储的值更为丰富。
+
+我们可以像操作数组一样来操作字符串：str.slice(0,1) | str[0]。
+
+譬如首字母大写：word.charAt(0).toUpperCase()等同于 word[0].toUpperCase()。
 
 假设需要转化的句子为：str = "sHoRt AnD sToUt"
 
