@@ -36,3 +36,12 @@
 </div>
 
 没有target class 如何获取它的第二个子元素呢？为什么换成.well反而不对呢
+
+
+***
+button 里内置了target class啊。
+
+$(".target:nth-child(2)")获取到的是#target2
+
+$(".well:nth-child(2)")获取的是#right-well
+
