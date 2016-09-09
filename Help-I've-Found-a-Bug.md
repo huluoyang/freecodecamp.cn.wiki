@@ -1,1 +1,0 @@
-run 'E'.charCodeAt(0) get the result is 69 . if according to the content -- '一个常见的案例就是ROT13密码，字母会移位13个位置。' . so 69 subtract 13 is 56 . but String.fromCharCode(56) get '8' not 'R' so, please see and fix the problem then tell me .
