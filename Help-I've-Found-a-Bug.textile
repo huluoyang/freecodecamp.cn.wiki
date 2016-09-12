@@ -47,3 +47,8 @@ if((contacts[i].firstName!=firstName)){
 
 // Change these values to test your function
 lookUp("Sherlock", "likes");
+***
+for循环里3个if判断语句，从表面看好像逻辑可行。
+但你实际模仿下程序的运行，就知道问题所在。
+推荐你将此问题迁移到Issues区，会有更多小伙伴来解答。
+这里wiki，希望你能理解。
