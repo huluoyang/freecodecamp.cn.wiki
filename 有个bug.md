@@ -34,3 +34,6 @@
 ******
     $("#target5").clone().appendTo("#left-well"); 编辑后 left-well 有一个target5 ,这是对的。可是点击Runtest ，又多了一个target 5.不知道什么情况
 
+***
+请关注Issue: https://github.com/huluoyang/freecodecamp.cn/issues/221
+这里是wiki，稍后会关闭此贴，希望你能理解。
