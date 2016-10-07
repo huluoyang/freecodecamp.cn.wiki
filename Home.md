@@ -37,7 +37,7 @@ clone此项目到你的本地仓库，基于编辑器或IDE翻译完成后commit
 
 每个学期里面有很多课程，每个json文件代表一个课程。
 
-更改课程对应的json文件中的discription和tests部分即可，
+更改课程对应的json文件中的description和tests部分即可，
 
 title请不要翻译，因为title会附加在url后面，如果是中文会有问题。
 
